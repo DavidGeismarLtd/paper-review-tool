@@ -28,6 +28,11 @@ An agent that acts as a facilitator for the reviewer. It could:
 2. Talk to experienced reviewers in those fields about how they work and where they get stuck.
 3. Build a first version with the reviewers who want to help shape it.
 
+## Documents
+
+- [Research findings and action plan](docs/findings.md): which fields to explore first, what already exists, the interview guide and a six-week plan.
+- [Reviewers to consider for interviews](docs/reviewers.md): ten people each in epidemiology and economics, with sources, published work contacts and how to approach them.
+
 ## Open questions
 
 - Which fields have the most mistakes, and how reliable are the AI flags?
